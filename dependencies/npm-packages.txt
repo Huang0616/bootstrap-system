@@ -1,0 +1,31 @@
+# NPM 全局包列表
+# 使用方式: xargs npm install -g < npm-packages.txt
+
+# 包管理器
+pnpm
+yarn
+npm-check-updates
+
+# 开发工具
+typescript
+eslint
+prettier
+
+# 构建工具
+vite
+webpack-cli
+rollup
+
+# 测试工具
+jest
+@vue/cli
+create-react-app
+
+# 服务器工具
+serve
+http-server
+nodemon
+
+# 其他实用工具
+npm
+npx

@@ -1,0 +1,40 @@
+# Homebrew Bundle 依赖列表
+# 使用方式: brew bundle --file=dependencies/brew-bundle.txt
+
+# 核心开发工具
+git
+node
+python@3.12
+python3
+
+# 版本管理
+nvm
+
+# CLI 工具
+ripgrep     # 快速文件搜索
+fd          # 快速文件查找
+htop        # 系统监控
+tree        # 目录树
+jq          # JSON 处理
+wget        # 下载工具
+curl        # HTTP 客户端
+gh          # GitHub CLI
+
+# 其他实用工具
+bat         # cat 的增强版
+exa         # ls 的增强版
+fzf         # 模糊查找
+tmux        # 终端复用
+neovim      # 现代化 Vim
+
+# 开发工具
+docker      # Docker CLI
+docker-compose
+
+# 数据库客户端
+mysql-client
+postgresql-client
+redis
+
+# 其他
+watch       # 监控命令输出

@@ -1,0 +1,30 @@
+# Python 包列表
+# 使用方式: pip3 install -r pip-packages.txt
+
+# 核心工具
+pip
+setuptools
+wheel
+
+# 虚拟环境管理
+virtualenv
+
+# 开发工具
+black
+isort
+flake8
+mypy
+
+# 常用库
+requests
+beautifulsoup4
+pandas
+numpy
+
+# 工具库
+pyyaml
+python-dotenv
+
+# 其他
+tqdm
+rich
